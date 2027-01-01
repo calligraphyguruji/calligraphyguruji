@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1287" height="326" viewBox="0 0 1287 326" role="img" aria-labelledby="title description">
 <title id="title">calligraphyguruji GitHub Contribution Heatmap</title>
-<desc id="description">1,972 contributions from 2026-01-01 to 2026-12-31. Sunday at top, weeks left to right. Numbers are exact daily counts. Source: GitHub GraphQL contributionCalendar.</desc>
+<desc id="description">1,972 contributions from 2026-01-02 to 2027-01-01. Sunday at top, weeks left to right. Numbers are exact daily counts. Source: GitHub GraphQL contributionCalendar.</desc>
 <style>text{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif;fill:#919ba7;font-size:12px}.count{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-weight:600;text-anchor:middle;dominant-baseline:central}</style>
 <rect x="0.5" y="0.5" width="1286" height="325" rx="10" fill="#0d1117" stroke="#30363d"/>
 <text x="22" y="31" style="font-size:20px;font-weight:600;fill:#f0f6fc">1,972 contributions</text>
-<text x="22" y="53">01 Jan 2026 – 31 Dec 2026 · 365 days · @calligraphyguruji</text>
+<text x="22" y="53">02 Jan 2026 – 01 Jan 2027 · 365 days · @calligraphyguruji</text>
 <text x="1265" y="31" text-anchor="end" style="font-size:11px;letter-spacing:1px">GITHUB / DAILY ACTIVITY</text>
 <text x="51" y="82">Jan</text>
 <text x="166" y="82">Feb</text>
@@ -18,6 +18,7 @@
 <text x="948" y="82">Oct</text>
 <text x="1063" y="82">Nov</text>
 <text x="1155" y="82">Dec</text>
+<text x="1247" y="82">Jan</text>
 <text x="18" y="110" style="font-size:10px">Sun</text>
 <text x="18" y="133" style="font-size:10px">Mon</text>
 <text x="18" y="156" style="font-size:10px">Tue</text>
@@ -25,8 +26,6 @@
 <text x="18" y="202" style="font-size:10px">Thu</text>
 <text x="18" y="225" style="font-size:10px">Fri</text>
 <text x="18" y="248" style="font-size:10px">Sat</text>
-<g data-date="2026-01-01" data-count="0"><title>2026-01-01: 0</title><rect x="51" y="188" width="20" height="20" rx="3" fill="#161b22"/>
-</g>
 <g data-date="2026-01-02" data-count="0"><title>2026-01-02: 0</title><rect x="51" y="211" width="20" height="20" rx="3" fill="#161b22"/>
 </g>
 <g data-date="2026-01-03" data-count="0"><title>2026-01-03: 0</title><rect x="51" y="234" width="20" height="20" rx="3" fill="#161b22"/>
@@ -894,6 +893,8 @@
 </g>
 <g data-date="2026-12-31" data-count="27"><title>2026-12-31: 27</title><rect x="1247" y="188" width="20" height="20" rx="3" fill="#39d353"/>
 <text x="1257.0" y="198.0" class="count" style="font-size:12px;fill:#0d1117">27</text>
+</g>
+<g data-date="2027-01-01" data-count="0"><title>2027-01-01: 0</title><rect x="1247" y="211" width="20" height="20" rx="3" fill="#161b22"/>
 </g>
 <text x="22" y="292">Exact daily counts · GitHub calendar dates · Today may still change</text>
 <text x="1041" y="291">Less</text>
